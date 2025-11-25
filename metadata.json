@@ -1,0 +1,5 @@
+{
+  "name": "Valorant Audio Lab",
+  "description": "A specialized tool for analyzing Valorant weapon skin sound effects, featuring 3D frequency visualization and AI-powered sound element analysis.",
+  "requestFramePermissions": []
+}
